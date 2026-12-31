@@ -1,0 +1,49 @@
+{
+	"name": "silk-scenario-dev",
+	"version": "0.0.0",
+	"private": true,
+	"description": "Silk scenario test repository: one package, pull requests into dev and a dry-run release from main.",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/savvy-web/silk-scenario-dev.git"
+	},
+	"license": "MIT",
+	"type": "module",
+	"scripts": {
+		"build": "turbo run build --log-order=grouped --log-prefix=none",
+		"ci:build": "CI=\"true\" turbo run build --log-order=grouped --output-logs=full --log-prefix=none",
+		"ci:test": "CI=\"true\" vitest run",
+		"ci:version": "savvy changeset version",
+		"lint": "biome check --max-diagnostics=none",
+		"lint:fix": "biome check --write --max-diagnostics=none",
+		"lint:md": "markdownlint-cli2 --config ./lib/configs/.markdownlint-cli2.jsonc",
+		"lint:md:fix": "markdownlint-cli2 --config ./lib/configs/.markdownlint-cli2.jsonc --fix",
+		"prepare": "husky",
+		"test": "vitest run",
+		"typecheck": "turbo run types:check --log-prefix=none --log-order=grouped"
+	},
+	"devDependencies": {
+		"@effected/plugin": "catalog:effected",
+		"@savvy-web/silk": "catalog:silk",
+		"@types/node": "catalog:effected",
+		"typescript": "catalog:effected",
+		"vitest": "^5.1.2"
+	},
+	"engines": {
+		"node": ">=24.11.0"
+	},
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.30.1",
+			"onFail": "download"
+		},
+		"runtime": [
+			{
+				"name": "node",
+				"version": "26.14.0",
+				"onFail": "ignore"
+			}
+		]
+	}
+}

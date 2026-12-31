@@ -1,2 +1,7 @@
 # silk-scenario-dev
-Silk scenario test repository: one package, pull requests into dev and a dry-run release from main. Test content only.
+
+Silk scenario test repository: one package, pull requests into `dev` and a dry-run release from `main`.
+
+Changes go into `dev` by pull request, `dev` is then pushed to `main`, and the release pull request is made from there. Merging that one publishes nothing: the publish is a dry run.
+
+The Silk scenario runner in [savvy-web/silk](https://github.com/savvy-web/silk/tree/dev/integration) opens pull requests here and checks what the staging Savvy Web bot reports. Everything in this repository is test content.
