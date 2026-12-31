@@ -1,6 +1,6 @@
 {
 	"name": "@savvy-web/silk-scenario-dev",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"private": true,
 	"description": "Test content of the Silk scenario repository silk-scenario-dev. It is never published.",
 	"repository": {
