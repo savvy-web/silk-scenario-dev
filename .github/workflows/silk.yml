@@ -19,7 +19,7 @@ on:
         description: What the run does, shown before the plan id in its name
         type: string
       runner:
-        description: Label of the runner to use
+        description: Label of the runner that the run uses
         type: string
         default: ubuntu-latest
 
