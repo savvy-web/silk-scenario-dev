@@ -29,7 +29,9 @@
 	"publishConfig": {
 		"access": "public",
 		"targets": {
-			"npm": true
+			"savvy": {
+				"registry": "https://registry.savvyweb.systems/npm/~savvy/"
+			}
 		}
 	}
 }
