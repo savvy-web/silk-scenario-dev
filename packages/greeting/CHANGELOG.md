@@ -1,5 +1,17 @@
 # @savvy-web/silk-scenario-dev
 
+## 0.4.0
+
+### Features
+
+- A shout, beside the welcome. [#15][#15]
+
+### Thanks
+
+Thanks to [@spencerbeggs](https://github.com/spencerbeggs) for their contributions!
+
+[#15]: https://github.com/savvy-web/silk-scenario-dev/pull/15
+
 ## 0.3.0
 
 ### Features
