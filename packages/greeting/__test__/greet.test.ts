@@ -1,5 +1,5 @@
 import { expect, it } from "vitest";
-import { farewell, greet, welcome } from "../src/index.js";
+import { farewell, greet, shout, welcome } from "../src/index.js";
 
 it("greets by name", () => {
 	expect(greet("Silk")).toBe("Hello, Silk");
@@ -11,4 +11,8 @@ it("says goodbye by name", () => {
 
 it("welcomes by name", () => {
 	expect(welcome("Silk")).toBe("Welcome, Silk");
+});
+
+it("shouts by name", () => {
+	expect(shout("Silk")).toBe("HEY, SILK");
 });
