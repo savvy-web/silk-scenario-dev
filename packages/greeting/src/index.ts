@@ -17,3 +17,10 @@ export const greet = (name: string): string => `Hello, ${name}`;
  * @public
  */
 export const farewell = (name: string): string => `Goodbye, ${name}`;
+
+/**
+ * A welcome, which reaches `main` by a promotion of the bot.
+ *
+ * @public
+ */
+export const welcome = (name: string): string => `Welcome, ${name}`;
