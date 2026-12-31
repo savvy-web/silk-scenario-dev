@@ -10,3 +10,10 @@
  * @public
  */
 export const greet = (name: string): string => `Hello, ${name}`;
+
+/**
+ * A farewell, the first change to arrive through `dev`.
+ *
+ * @public
+ */
+export const farewell = (name: string): string => `Goodbye, ${name}`;
