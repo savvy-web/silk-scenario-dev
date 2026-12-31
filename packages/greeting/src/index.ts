@@ -24,3 +24,10 @@ export const farewell = (name: string): string => `Goodbye, ${name}`;
  * @public
  */
 export const welcome = (name: string): string => `Welcome, ${name}`;
+
+/**
+ * A shout, which `dev` holds before a release.
+ *
+ * @public
+ */
+export const shout = (name: string): string => `HEY, ${name.toUpperCase()}`;
