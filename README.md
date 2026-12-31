@@ -6,7 +6,7 @@ Changes go into `dev` by pull request, `dev` is then pushed to `main`, and the r
 
 The Silk scenario runner in [savvy-web/silk](https://github.com/savvy-web/silk/tree/dev/integration) opens pull requests here and checks what the staging Savvy Web bot reports. Everything in this repository is test content.
 
-The welcome is the first feature the bot promotes, with its tests.
+The welcome came first, says dev.
 
 A commit can reach `main` while an update runs on `dev`; the update goes on.
 
