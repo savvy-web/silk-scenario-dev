@@ -15,3 +15,5 @@ A promotion moves `main` to the commit `dev` is at.
 ## Promotion
 
 The bot moves `dev` to `main` once a person approves its pull request.
+
+A whisper waits on `dev` while a release is made.
