@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       plan-id:
-        description: Plan id assigned by the Savvy Web App
+        description: Plan id assigned by the Savvy Web App, unique to a run
         required: true
         type: string
       title:
