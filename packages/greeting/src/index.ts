@@ -31,3 +31,10 @@ export const welcome = (name: string): string => `Welcome, ${name}`;
  * @public
  */
 export const shout = (name: string): string => `HEY, ${name.toUpperCase()}`;
+
+/**
+ * A whisper, which waits on `dev` during a release.
+ *
+ * @public
+ */
+export const whisper = (name: string): string => `psst, ${name.toLowerCase()}`;
