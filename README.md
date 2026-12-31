@@ -9,3 +9,7 @@ The Silk scenario runner in [savvy-web/silk](https://github.com/savvy-web/silk/t
 A commit can reach `main` while an update runs on `dev`; the update goes on.
 
 A promotion moves `main` to the commit `dev` is at.
+
+## Promotion
+
+The bot moves `dev` to `main` once a person approves its pull request.
