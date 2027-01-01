@@ -1,5 +1,17 @@
 # @savvy-web/silk-scenario-dev
 
+## 0.5.0
+
+### Features
+
+- A whisper, beside the shout. [#19][#19]
+
+### Thanks
+
+Thanks to [@savvy-web-staging](https://github.com/apps/savvy-web-staging) for their contributions!
+
+[#19]: https://github.com/savvy-web/silk-scenario-dev/pull/19
+
 ## 0.4.0
 
 ### Features
