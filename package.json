@@ -12,6 +12,9 @@
 	"scripts": {
 		"build": "turbo run build --log-order=grouped --log-prefix=none",
 		"ci:build": "CI=\"true\" turbo run build --log-order=grouped --output-logs=full --log-prefix=none",
+		"ci:job:fail": "echo this job fails on purpose && exit 3",
+		"ci:job:pass": "echo this job passes",
+		"ci:job:slow": "sleep 900",
 		"ci:test": "CI=\"true\" vitest run",
 		"ci:version": "savvy changeset version",
 		"lint": "biome check --max-diagnostics=none",
